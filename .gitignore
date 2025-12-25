@@ -1,0 +1,57 @@
+####################################
+# ENV FILES & SECRETS
+####################################
+.env
+.env.*
+!.env.example
+
+####################################
+# LARAVEL
+####################################
+/backend-laravel/vendor/
+/backend-laravel/node_modules/
+/backend-laravel/storage/*.key
+/backend-laravel/storage/framework/cache/*
+/backend-laravel/storage/framework/sessions/*
+/backend-laravel/storage/framework/views/*
+/backend-laravel/storage/logs/*
+/backend-laravel/bootstrap/cache/*
+/backend-laravel/public/storage
+
+####################################
+# NODE / AUTOMATION
+####################################
+/article-automation-node/node_modules/
+npm-debug.log*
+yarn-error.log*
+
+####################################
+# REACT / FRONTEND
+####################################
+/frontend-react/node_modules/
+/frontend-react/dist
+/frontend-react/.vite
+
+####################################
+# SYSTEM FILES
+####################################
+.DS_Store
+Thumbs.db
+
+####################################
+# IDE / EDITOR
+####################################
+.vscode/
+.idea/
+*.swp
+*.swo
+
+####################################
+# LOGS
+####################################
+*.log
+
+####################################
+# MISC
+####################################
+coverage/
